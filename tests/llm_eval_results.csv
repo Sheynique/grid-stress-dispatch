@@ -1,0 +1,56 @@
+time,provider,model,board,run,accepted,reasons,llm_text
+2026-11-29T11:08:15,vertex,gemini-3-flash-preview,normal,1,True,,"- Bruce is P1 with 98% peak risk at 00:00; Own LDC crew must respond now to perform transformer loading and cooling checks and confirm the switching plan.
+- Northeast is P2 with 90% peak risk at 19:00; Own LDC crew is to pre-position.
+- Northwest, East, West, Ottawa, Essa, Toronto, Southwest, and Niagara are P3 and P4 zones with peak risks between 80% and 22% and no crews needed."
+2026-11-29T11:08:20,vertex,gemini-3-flash-preview,normal,2,True,,"- Bruce is P1 with a peak risk of 98% at 00:00; Own LDC crew is to respond now.
+- Northeast is P2 with a peak risk of 90% at 19:00; Own LDC crew is to pre-position.
+- Northwest, East, West, Ottawa, Essa, Toronto, Southwest, and Niagara are P3 or P4 zones requiring no crew."
+2026-11-29T11:08:23,vertex,gemini-3-flash-preview,normal,3,True,,"- Bruce is P1 with 98% peak risk at 00:00; Own LDC crew is in immediate response to respond now and perform transformer loading and cooling check and confirm switching plan.
+- Northeast is P2 with 90% peak risk at 19:00; Own LDC crew will pre-position.
+- Northwest, East, and West are P3 while Ottawa, Essa, Toronto, Southwest, and Niagara are P4; no crew needed for these zones."
+2026-11-29T11:08:28,vertex,gemini-3-flash-preview,normal,4,True,,"- Bruce is P1 with a peak risk of 98% at 00:00; Own LDC crew is to respond now for immediate response.
+- Northeast is P2 with a peak risk of 90% at 19:00; Own LDC crew is to pre-position.
+- Northwest, East, West, Ottawa, Essa, Toronto, Southwest, and Niagara are P3 and P4 zones with no crew needed."
+2026-11-29T11:08:34,vertex,gemini-3-flash-preview,normal,5,True,,"- Bruce is P1 with 98% peak risk at 00:00; Own LDC crew to respond now.
+- Northeast is P2 with 90% peak risk at 19:00; Own LDC crew to pre-position.
+- Northwest, East, West, Ottawa, Essa, Toronto, Southwest, and Niagara are P3 and P4 zones with no crew needed."
+2026-11-29T11:08:39,vertex,gemini-3-flash-preview,quiet,1,True,,"- There are no P1 or P2 zones currently reported.
+- West and Northeast are P3 zones with peak risks of 35% and 31% at 15:00.
+- Southwest, Toronto, Essa, Northwest, Niagara, East, Bruce, and Ottawa are P4 zones with peak risks between 27% and 8% at 15:00.
+- No crew is needed for any zone."
+2026-11-29T11:08:46,vertex,gemini-3-flash-preview,quiet,2,True,,"- There are no P1 zones identified for this shift.
+- There are no P2 zones identified for this shift.
+- West, Northeast, Southwest, Toronto, Essa, Northwest, Niagara, East, Bruce, and Ottawa are P3/P4 zones with peak risks from 8% to 35% at 15:00."
+2026-11-29T11:08:52,vertex,gemini-3-flash-preview,quiet,3,True,,"- No P1 priority zones are identified for this shift.
+- No P2 priority zones are identified for this shift.
+- P3 and P4 zones include West, Northeast, Southwest, Toronto, Essa, Northwest, Niagara, East, Bruce, and Ottawa with peak risks from 35% to 8% at 15:00."
+2026-11-29T11:08:58,vertex,gemini-3-flash-preview,quiet,4,True,,"- There are no P1 priority zones identified for this shift.
+- There are no P2 priority zones identified for this shift.
+- West and Northeast are P3, while Southwest, Toronto, Essa, Northwest, Niagara, East, Bruce, and Ottawa are P4, with no crew needed in any zone."
+2026-11-29T11:09:06,vertex,gemini-3-flash-preview,quiet,5,False,Northeast labelled P4 but board says P3,"- There are no P1 zones to report for this shift.
+- There are no P2 zones to report for this shift.
+- P3 zones West and Northeast and P4 zones Southwest, Toronto, Essa, Northwest, Niagara, East, Bruce, and Ottawa require no crew needed."
+2026-11-29T11:09:11,vertex,gemini-3-flash-preview,heavy,1,True,,"- Bruce (P1) has a peak risk of 98% at 00:00 with Own LDC crew in immediate response mode.
+- Northeast (P1) reaches 90% peak risk at 19:00 with Own LDC crew to pre-position.
+- Northwest (P1) shows 80% peak risk at 02:00 with Own LDC crew assigned.
+- East (P1) hits 69% peak risk at 17:00 with Own LDC crew assigned.
+- West, Ottawa, Essa, Toronto, Southwest, and Niagara are P3 or P4 zones requiring no crew."
+2026-11-29T11:09:16,vertex,gemini-3-flash-preview,heavy,2,True,,"- Bruce (P1) has a peak risk of 98% at 00:00 with Own LDC crew in Immediate response mode.
+- Northeast (P1) reaches 90% peak risk at 19:00 with Own LDC crew to Pre-position.
+- Northwest (P1) shows 80% peak risk at 02:00 with Own LDC crew assigned.
+- East (P1) has a peak risk of 69% at 17:00 with Own LDC crew assigned.
+- Zones West, Ottawa, Essa, Toronto, Southwest, and Niagara are P3 or P4 status requiring no crews."
+2026-11-29T11:09:21,vertex,gemini-3-flash-preview,heavy,3,True,,"- Bruce (P1) has a peak risk of 98% at 00:00 with Own LDC crew in immediate response mode.
+- Northeast (P1) shows a peak risk of 90% at 19:00 with Own LDC crew to pre-position.
+- Northwest (P1) reaches a peak risk of 80% at 02:00 with Own LDC crew assigned.
+- East (P1) has a peak risk of 69% at 17:00 with Own LDC crew assigned.
+- Remaining zones West, Ottawa, Essa, Toronto, Southwest, and Niagara are P3 or P4 and require no crew."
+2026-11-29T11:09:27,vertex,gemini-3-flash-preview,heavy,4,True,,"- Bruce is P1 with 98% peak risk at 00:00; Own LDC crew is in immediate response mode.
+- Northeast is P1 with 90% peak risk at 19:00; Own LDC crew is to pre-position.
+- Northwest is P1 with 80% peak risk at 02:00; Own LDC crew is assigned.
+- East is P1 with 69% peak risk at 17:00; Own LDC crew is assigned.
+- West is P3, while Ottawa, Essa, Toronto, Southwest, and Niagara are P4; no crews are needed for these zones."
+2026-11-29T11:09:32,vertex,gemini-3-flash-preview,heavy,5,True,,"- Bruce (P1) has a peak risk of 98% at 00:00 with Own LDC crew in immediate response mode.
+- Northeast (P1) reaches a peak risk of 90% at 19:00 with Own LDC crew in pre-position mode.
+- Northwest (P1) at 80% risk at 02:00 and East (P1) at 69% risk at 17:00 are both assigned to Own LDC crews.
+- Remaining zones West, Ottawa, Essa, Toronto, Southwest, and Niagara are P3 or P4 priority with no crew needed."

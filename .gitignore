@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets – never commit keys or credentials (contract §12.2)
+.env
+*.env
+*credentials*.json
+*service-account*.json
+application_default_credentials.json
+
+# Local leftovers
+*.bak
+.DS_Store
+Thumbs.db
