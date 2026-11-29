@@ -59,8 +59,8 @@ The public demo runs on Google Cloud Run (`deploy.ps1` / `deploy.sh`). It is not
 
 ```powershell
 cd capstone-deploy
-powershell -ExecutionPolicy Bypass -File ..\deploy.ps1 -ProjectId YOUR_PROJECT_ID
+powershell -ExecutionPolicy Bypass -File .\deploy.ps1 -ProjectId YOUR_PROJECT_ID
 ```
 
-Each run creates a new API key for the API service. The LLM briefing on Cloud Run uses the service account
+Each run creates a new API key for the API service (printed at the end) and replaces the old one. The LLM briefing on Cloud Run uses the service account
 (Vertex AI User role) via Application Default Credentials. No API key is stored anywhere.
