@@ -11,7 +11,7 @@ Ports the FINAL design from "ML Capstone.ipynb" (sliding-threshold v3):
      → severity tier Normal / Watch / Warning / Critical, stress = Warning|Critical
   4. Direct multi-horizon ML: XGBoost + CatBoost per zone × horizon (T+1…T+24),
      ensemble = average, decision threshold tuned on the validation year
-  5. v3 priority matrix (Severity × Persistence, cut-offs = 50/75/90th pct of validation year)
+  5. v3 priority matrix (Severity × Persistence, cut-offs = 45/75/92nd pct of validation year, per issue hour)
   6. Exports everything the Streamlit app needs into one artifacts folder.
 
 Run:  python mvp_pipeline.py --out artifacts            (full: 24 horizons)

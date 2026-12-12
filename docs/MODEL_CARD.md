@@ -11,7 +11,7 @@ For each of 10 IESO transmission zones, predict whether each of the next 24 hour
 | Statistical layer (label) | Month-hour baseline from the previous year (sliding). Warning: above P95, \|z\| ≥ 3 or outside the 3 × IQR fence. Critical: above P99, a record, or \|z\| ≥ 3 *and* outside the 3 × IQR fence |
 | ML layer | Per zone and horizon (T+1 … T+24, direct multi-horizon): XGBoost (600 trees, depth 4) + CatBoost (600 iterations, depth 4), class-weighted, early-stopped on 2025. The two probabilities are averaged into an ensemble |
 | Alert threshold | Tuned on 2025 for **F2** (recall weighted 2×), because missing an event costs more than a standby call |
-| Priority matrix (v3) | Severity (peak probability, next 24 h) × persistence (expected stress hours); cut-offs at the 50/75/90th percentiles of 2025 |
+| Priority matrix (v3) | Severity (peak probability, next 24 h) × persistence (expected stress hours); cut-offs at the 45/75/92nd percentiles of 2025, calibrated separately for each issue hour (see `docs/adr/0001-priority-cut-offs.md`) |
 | Crew routing | Written rules: P1 dispatch (respond now or pre-position 2 h before onset), P2 inspection within 12 h, P3 SCADA review, P4 routine |
 
 Features: 19 hourly features per zone plus 7 statistical and 6 target-hour features (see the data card). Only past data is used, so nothing leaks from the predicted hour.
