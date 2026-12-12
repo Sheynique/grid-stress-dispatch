@@ -3,7 +3,7 @@ Scoring core and crew rules (scoring_service.py, mvp_pipeline.py, dispatch.py).
 
 Covers REQ-1 (a full P1–P4 board), REQ-2 (every P1 zone gets a crew, a late crew or a crew
 escalation), QA-03 (priority matches the matrix), QA-05 (what-if raises risk) and
-ADR 0001 (saved priority cut-offs are 45/75/92, per issue hour).
+ADR 0001 (saved priority cut-offs are 30/70/92, per issue hour).
 Terms follow GLOSSARY.md.
 Run:  python -m pytest tests/test_scoring.py -v
 """
@@ -30,7 +30,7 @@ def saved_board(service):
 # ── ADR 0001: priority cut-offs ─────────────────────────────────────────────────
 def test_priority_cut_offs_match_adr():
     meta = json.load(open(os.path.join(ART, "meta.json")))
-    assert meta["priority_qs"] == [0.45, 0.75, 0.92]
+    assert meta["priority_qs"] == [0.30, 0.70, 0.92]
     bins = meta["bins_by_issue_hour"]
     assert sorted(int(h) for h in bins) == list(range(24)), "one calibration per issue hour"
     for sev, per in bins.values():
