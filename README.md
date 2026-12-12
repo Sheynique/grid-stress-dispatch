@@ -45,6 +45,7 @@ python -m pytest tests -v
 | `tests/test_scoring.py` | Board has all 10 zones; priority follows the matrix; risks come from the T+1…T+24 probabilities; every P1 zone gets a crew, a late crew (marked "(LATE)") or a crew escalation; a what-if with higher demand raises risk; saved cut-offs match ADR 0001 | QA-01, QA-03, QA-04, QA-05 |
 | `tests/test_api.py` | REST API: health, API key, what-if and hourly rows, invalid input refused with 422 and a reason, IESO outage → 502 | QA-07, QA-14, QA-15, QA-16 |
 | `tests/test_qa_inputs.py` | The files in `tests/qa_inputs/` behave as the QA plan says | QA-05, QA-06 |
+| `tests/test_ieso_download.py` | IESO download: a dropped connection is retried; a year that keeps failing raises instead of being skipped; an unpublished year (404) is skipped | D8 |
 
 Other test tools:
 
@@ -77,7 +78,7 @@ Python package licences: `THIRD_PARTY_LICENSES.md`.
 
 ## Generative AI disclosure (contract §12.6)
 
-The test harness (`tests/conftest.py`, `tests/test_api.py`, `tests/test_scoring.py`, `tests/test_qa_inputs.py`, `tests/smoke_live.py`, `tests/qa_inputs/`), the API input limits in `api.py`, `recalibrate_cutoffs.py`, `list_licences.py`, `GLOSSARY.md` and `docs/adr/0001-priority-cut-offs.md` were written with the help of Claude (Anthropic) in Claude Code, from decisions the team made and reviewed.
+The test harness (`tests/conftest.py`, `tests/test_api.py`, `tests/test_scoring.py`, `tests/test_qa_inputs.py`, `tests/test_ieso_download.py`, `tests/smoke_live.py`, `tests/qa_inputs/`), the API input limits in `api.py`, the IESO download retries in `mvp_pipeline.py`, `recalibrate_cutoffs.py`, `list_licences.py`, `GLOSSARY.md` and `docs/adr/0001-priority-cut-offs.md` were written with the help of Claude (Anthropic) in Claude Code, from decisions the team made and reviewed.
 
 ## Files
 

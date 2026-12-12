@@ -435,7 +435,8 @@ if page == "Today's board":
         top[0].caption(f"IESO zonal demand available up to **{base.index.max():%a %d %b %Y, %H:00}**.")
         show_board(*run("IESO PUB_DemandZonal", base))
     except Exception as e:
-        st.error(f"Couldn't download IESO data ({e}).")
+        st.error(f"Couldn't download IESO data ({e}). Try **Pull latest IESO data** again in a minute, "
+                 "or use **Score my demand → Saved history**.")
 
 elif page == "Score my demand":
     headline("Score your own demand", "New hours are added right after the last real hour; "

@@ -66,16 +66,39 @@ SEASON_MAP = {12: 1, 1: 1, 2: 1, 3: 2, 4: 2, 5: 2, 6: 3, 7: 3, 8: 3, 9: 4, 10: 4
 
 
 # ───────────────────────────── 1. data ─────────────────────────────
+DOWNLOAD_ATTEMPTS = 3      # tries per yearly file before giving up
+RETRY_WAIT_S = 2           # seconds before the 2nd try, doubled before the 3rd
+
+
+def _not_published(e: Exception) -> bool:
+    """True only when IESO answers 404, i.e. that year's file does not exist yet."""
+    return getattr(e, "code", None) == 404
+
+
 def load_raw(first_year: int = FIRST_YEAR, last_year: int | None = None) -> pd.DataFrame:
-    """Download every available IESO zonal-demand year and stack them."""
+    """Download every available IESO zonal-demand year and stack them.
+
+    A year whose file does not exist yet (HTTP 404, e.g. on 1 January) is skipped. Any other
+    failure (dropped connection, timeout, server error) is retried, then raised: skipping it
+    would quietly build the board from older data (defect D8)."""
     last_year = last_year or pd.Timestamp.now().year
     frames = []
     for y in range(first_year, last_year + 1):
-        try:
-            frames.append(pd.read_csv(ZONAL_URL.format(y), skiprows=3))
-            print(f"  loaded {y}")
-        except Exception as e:                       # current year may not be published yet
-            print(f"  skipped {y}: {e}")
+        for attempt in range(1, DOWNLOAD_ATTEMPTS + 1):
+            try:
+                frames.append(pd.read_csv(ZONAL_URL.format(y), skiprows=3))
+                print(f"  loaded {y}")
+                break
+            except Exception as e:
+                if _not_published(e):
+                    print(f"  skipped {y}: not published yet ({e})")
+                    break
+                if attempt == DOWNLOAD_ATTEMPTS:
+                    raise RuntimeError(f"IESO {y} file failed after {attempt} tries: {e}") from e
+                print(f"  retrying {y} ({attempt}/{DOWNLOAD_ATTEMPTS}): {e}")
+                time.sleep(RETRY_WAIT_S * 2 ** (attempt - 1))
+    if not frames:
+        raise RuntimeError(f"No IESO zonal-demand file found for {first_year}–{last_year}")
     return pd.concat(frames, ignore_index=True)
 
 
