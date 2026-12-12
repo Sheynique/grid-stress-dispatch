@@ -31,7 +31,10 @@ Team dry run (not the professor's acceptance run). Cloud app: `https://grid-stre
   - East 72% (High) · P3 Monitor · 12.9 h
   - Ottawa 69% (High) · P3 Monitor · 6 h
   - Southwest 33% (Moderate) · P4 Routine · 3.2 h
-  - Toronto, Niagara and Bruce: small circles, tooltip not reached. Circle colour and tooltip band come from the same function (`service.py` `risk_band`).
+  - Toronto 29% (Moderate, yellow) · P4 Routine · 1.7 h
+  - Niagara 33% (Moderate, yellow) · P4 Routine · 3.6 h
+  - Bruce 18% (Low, green) · P4 Routine · 1.6 h
+  - These three were hovered by the team in a full-size browser (screenshots cropped to the map: `qa11_tooltip_toronto_20261212.png`, `qa11_tooltip_niagara_20261212.png`, `qa11_tooltip_bruce_20261212.png`). All 10 zones checked.
 
 ## Score my demand → Saved history, values unchanged (cloud) – QA-04
 
