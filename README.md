@@ -8,7 +8,7 @@ IESO public zonal demand → 24-hour stress outlook per transmission zone (XGBoo
 Requirements: Python 3.11 (tested; 3.14 also works), internet access for the IESO download.
 
 ```powershell
-cd capstone-deploy
+cd grid-stress-dispatch
 python -m venv .venv
 .venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
@@ -30,16 +30,46 @@ Open http://localhost:8501. Stop the app with **Ctrl+C** in the terminal.
 
 PowerShell example: `$env:LLM_PROVIDER="ollama"; streamlit run service.py`
 
-## Tests
+## Tests (test harness)
+
+All automated tests run locally with no LLM, no cloud account and no secrets (about 1 minute; the trained models load once).
 
 ```powershell
-pip install pytest
-python -m pytest tests -q          # validator, fallback and refusal tests (no LLM needed)
+pip install -r requirements-dev.txt
+python -m pytest tests -v
+```
+
+| File | What it checks | QA plan |
+|---|---|---|
+| `tests/test_briefing.py` | 21 labelled LLM briefing cases: accepted, rejected → template, refused; fallback with no LLM | QA-09, QA-10 |
+| `tests/test_scoring.py` | Board has all 10 zones; priority follows the matrix; risks come from the T+1…T+24 probabilities; every P1 zone gets a crew, a late crew (marked "(LATE)") or a crew escalation; a what-if with higher demand raises risk; saved cut-offs match ADR 0001 | QA-01, QA-03, QA-04, QA-05 |
+| `tests/test_api.py` | REST API: health, API key, what-if and hourly rows, invalid input refused with 422 and a reason, IESO outage → 502 | QA-07, QA-14, QA-15, QA-16 |
+| `tests/test_qa_inputs.py` | The files in `tests/qa_inputs/` behave as the QA plan says | QA-05, QA-06 |
+
+Other test tools:
+
+```powershell
 python tests/test_briefing.py      # prints the 21 labelled LLM cases with PASS/FAIL
 python tests/llm_eval.py 5         # real-LLM evaluation (needs an LLM configured)
 ```
 
-See `LLM_TASK_CARD.md` for the LLM task, rules, fallback and results.
+**Live check of the deployed API (optional).** Writes a dated log to `tests/evidence/`; the key is never written:
+
+```powershell
+$env:API_URL = "https://<your grid-stress-api Cloud Run address>"
+$env:API_KEY = "<key printed by deploy.ps1>"
+python tests/smoke_live.py
+```
+
+See `LLM_TASK_CARD.md` for the LLM task, rules, fallback and results, and `GLOSSARY.md` for the meaning of terms such as *board*, *priority*, *late crew* and *crew escalation*.
+
+## API input limits
+
+`POST /score` refuses (HTTP 422, with the reason) demand below 0 MW, demand above 3 × the zone's highest hour in the saved history, unknown zones, non-numeric values, and `hours` outside 1–168.
+
+## Generative AI disclosure (contract §12.6)
+
+The test harness (`tests/conftest.py`, `tests/test_api.py`, `tests/test_scoring.py`, `tests/test_qa_inputs.py`, `tests/smoke_live.py`, `tests/qa_inputs/`), the API input limits in `api.py`, `GLOSSARY.md` and `docs/adr/0001-priority-cut-offs.md` were written with the help of Claude (Anthropic) in Claude Code, from decisions the team made and reviewed.
 
 ## Files
 
@@ -58,7 +88,7 @@ See `LLM_TASK_CARD.md` for the LLM task, rules, fallback and results.
 The public demo runs on Google Cloud Run (`deploy.ps1` / `deploy.sh`). It is not needed to run or test the app.
 
 ```powershell
-cd capstone-deploy
+cd grid-stress-dispatch
 powershell -ExecutionPolicy Bypass -File .\deploy.ps1 -ProjectId YOUR_PROJECT_ID
 ```
 
