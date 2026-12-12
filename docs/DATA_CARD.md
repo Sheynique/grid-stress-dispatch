@@ -21,7 +21,7 @@ The zonal demand files are IESO content under the IESO website Terms of Use (las
 | Where the project reproduces IESO data | Notice |
 |---|---|
 | `artifacts/demand_clean.pkl` in the repository (cleaned copy of the CSVs) | In this data card and in `README.md` |
-| The app's board, charts, map and CSV / JSON downloads (derived from the data) | **Not shown in the app yet**: team to add the notice as a caption under the board |
+| The app's board, charts, map and CSV / JSON downloads (derived from the data) | Shown in the app: under the download buttons and as a footer on every view (since grid-stress-ui-00010, 12 Dec 2026). Not added to the machine-readable `?format=json` output or the REST API |
 | Report, presentation and screenshots | Add the notice to each |
 
 How the project meets the acceptable-use terms:

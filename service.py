@@ -321,6 +321,7 @@ def show_board(board, plan, probs, result):
     stamp = issued.replace(" ", "_").replace(":", "")
     c1.download_button("Download CSV", table.to_csv(index=False), f"grid_stress_{stamp}.csv", "text/csv")
     c2.download_button("Download JSON", json.dumps(result, indent=2), f"grid_stress_{stamp}.json", "application/json")
+    st.caption(f"Board derived from IESO zonal demand. {IESO_NOTICE}.")
     with st.expander("JSON response"):
         st.json(result)
 
@@ -410,6 +411,10 @@ def show_backtest():
     source("With the assumed 13 crews every P1 alert is covered; cutting to 3 crews drops P1 coverage to 22%.")
 
 
+# IESO Terms of Use: this notice must accompany every reproduction of IESO content (docs/DATA_CARD.md).
+IESO_NOTICE = ("Copyright © 2004-2026 Independent Electricity System Operator, all rights reserved. "
+               "This information is subject to the Terms of Use set out in the IESO's website (www.ieso.ca)")
+
 # ── page ──────────────────────────────────────────────────────────────────────
 st.title("Grid Stress & Maintenance Dispatch Assistant")
 st.markdown('<div class="byline">IESO zonal demand → 24-hour stress outlook → P1–P4 priority → crew plan · '
@@ -475,6 +480,10 @@ elif page == "Score my demand":
 
 else:
     show_backtest()
+
+st.divider()
+st.caption(f"Data: IESO public report PUB_DemandZonal. {IESO_NOTICE}. "
+           "IESO does not endorse this app; crew numbers and hub cities are assumptions, not IESO data.")
 
 with st.sidebar.expander("Use it like an API"):
     st.markdown("Add to the page address to get only the JSON:\n"
