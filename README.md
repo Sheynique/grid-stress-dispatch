@@ -69,7 +69,7 @@ See `LLM_TASK_CARD.md` for the LLM task, rules, fallback and results, and `GLOSS
 
 ## Generative AI disclosure (contract §12.6)
 
-The test harness (`tests/conftest.py`, `tests/test_api.py`, `tests/test_scoring.py`, `tests/test_qa_inputs.py`, `tests/smoke_live.py`, `tests/qa_inputs/`), the API input limits in `api.py`, `recalibrate_cutoffs.py`, `GLOSSARY.md` and `docs/adr/0001-priority-cut-offs.md` were written with the help of Claude (Anthropic) in Claude Code, from decisions the team made and reviewed.
+The test harness (`tests/conftest.py`, `tests/test_api.py`, `tests/test_scoring.py`, `tests/test_qa_inputs.py`, `tests/smoke_live.py`, `tests/qa_inputs/`), the API input limits in `api.py`, `recalibrate_cutoffs.py`, `list_licences.py`, `GLOSSARY.md` and `docs/adr/0001-priority-cut-offs.md` were written with the help of Claude (Anthropic) in Claude Code, from decisions the team made and reviewed.
 
 ## Files
 
@@ -81,6 +81,7 @@ The test harness (`tests/conftest.py`, `tests/test_api.py`, `tests/test_scoring.
 | `dispatch.py` | Crew routing rules (two-mode protocol) |
 | `briefing.py` | LLM shift briefing: facts, prompt, providers, validator, template fallback |
 | `api.py` | Optional REST API (FastAPI) |
+| `THIRD_PARTY_LICENSES.md` | Licence of every Python package used (contract §9); regenerate with `python list_licences.py` |
 | `recalibrate_cutoffs.py` | Recomputes the priority cut-offs (ADR 0001) from the saved models, without retraining |
 | `artifacts/` | Trained models, priority cut-offs, saved demand history |
 
