@@ -67,6 +67,14 @@ See `LLM_TASK_CARD.md` for the LLM task, rules, fallback and results, and `GLOSS
 
 `POST /score` refuses (HTTP 422, with the reason) demand below 0 MW, demand above 3 × the zone's highest hour in the saved history, unknown zones, non-numeric values, and `hours` outside 1–168.
 
+## Data licence
+
+Demand data come from the IESO public report *PUB_DemandZonal* and are used under the IESO website Terms of Use (www.ieso.ca). Details and how the project meets the terms: `docs/DATA_CARD.md`.
+
+> Copyright © 2004-2026 Independent Electricity System Operator, all rights reserved. This information is subject to the Terms of Use set out in the IESO's website (www.ieso.ca)
+
+Python package licences: `THIRD_PARTY_LICENSES.md`.
+
 ## Generative AI disclosure (contract §12.6)
 
 The test harness (`tests/conftest.py`, `tests/test_api.py`, `tests/test_scoring.py`, `tests/test_qa_inputs.py`, `tests/smoke_live.py`, `tests/qa_inputs/`), the API input limits in `api.py`, `recalibrate_cutoffs.py`, `list_licences.py`, `GLOSSARY.md` and `docs/adr/0001-priority-cut-offs.md` were written with the help of Claude (Anthropic) in Claude Code, from decisions the team made and reviewed.

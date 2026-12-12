@@ -4,13 +4,32 @@
 |---|---|
 | **Source** | Independent Electricity System Operator (IESO), public report *PUB_DemandZonal* |
 | **Access** | `https://reports-public.ieso.ca/public/DemandZonal/PUB_DemandZonal_{YEAR}.csv`, one CSV per year, downloaded fresh on every run. No account needed |
-| **Licence / permission** | Published openly by IESO on its public reports site. **Team to confirm and cite** the IESO website terms of use (ieso.ca → Terms of Use) before submission |
+| **Licence / permission** | IESO website [Terms of Use](https://www.ieso.ca/Terms-of-Use) (last updated 25 Jul 2022, checked 12 Dec 2026): a limited, non-exclusive licence to use and reproduce IESO content, provided the IESO copyright notice is included on every reproduction. See "Licence and attribution" below |
 | **Unit of analysis** | One zone-hour: hourly demand (MW) for one of 10 IESO transmission zones |
 | **Zones** | Northwest, Northeast, Ottawa, East, Toronto, Essa, Bruce, Southwest, Niagara, West |
 | **Period** | 1 Jan 2022 00:00 – 15 Nov 2026 23:00 in the report; the app downloads up to the latest published day |
 | **Size** | 42,719 raw hourly rows → 42,720 after re-indexing; 427,200 zone-hours |
 | **Personal / sensitive data** | None. These are aggregate system demand figures with no individuals, customers or locations finer than a zone |
 | **Publication lag** | IESO publishes once a day (about 08:00), up to the previous day. The app cannot see the current hour unless the user enters readings |
+
+## Licence and attribution
+
+The zonal demand files are IESO content under the IESO website Terms of Use (last updated 25 July 2022; checked by the team on 12 December 2026). The terms grant a limited, non-exclusive, non-sublicensable, non-transferable licence to use and reproduce the content, on condition that every reproduction carries this notice:
+
+> Copyright © 2004-2026 Independent Electricity System Operator, all rights reserved. This information is subject to the Terms of Use set out in the IESO's website (www.ieso.ca)
+
+| Where the project reproduces IESO data | Notice |
+|---|---|
+| `artifacts/demand_clean.pkl` in the repository (cleaned copy of the CSVs) | In this data card and in `README.md` |
+| The app's board, charts, map and CSV / JSON downloads (derived from the data) | **Not shown in the app yet**: team to add the notice as a caption under the board |
+| Report, presentation and screenshots | Add the notice to each |
+
+How the project meets the acceptable-use terms:
+
+- **No individuals.** The data are aggregate zone demand; the project does not try to identify anyone (terms forbid identifying individuals).
+- **No overloading.** The app downloads at most one CSV per year of data per refresh, not repeated scraping.
+- **No IESO trade-marks.** The app and documents do not use IESO logos or imply IESO endorsement; IESO is named only as the data source.
+- **As-is data.** IESO gives no warranty on availability, accuracy or currency, which is one reason the board is decision support for a human supervisor, not an automatic dispatch.
 
 ## Data dictionary
 
