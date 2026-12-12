@@ -45,6 +45,7 @@ python -m pytest tests -v
 | `tests/test_scoring.py` | Board has all 10 zones; priority follows the matrix; risks come from the T+1…T+24 probabilities; every P1 zone gets a crew, a late crew (marked "(LATE)") or a crew escalation; a what-if with higher demand raises risk; saved cut-offs match ADR 0001 | QA-01, QA-03, QA-04, QA-05 |
 | `tests/test_api.py` | REST API: health, API key, what-if and hourly rows, invalid input refused with 422 and a reason, IESO outage → 502 | QA-07, QA-14, QA-15, QA-16 |
 | `tests/test_qa_inputs.py` | The files in `tests/qa_inputs/` behave as the QA plan says | QA-05, QA-06 |
+| `tests/test_ieso_download.py` | IESO download: a dropped connection is retried; a year that keeps failing raises instead of being skipped; an unpublished year (404) is skipped | D8 |
 
 Other test tools:
 
@@ -67,9 +68,17 @@ See `LLM_TASK_CARD.md` for the LLM task, rules, fallback and results, and `GLOSS
 
 `POST /score` refuses (HTTP 422, with the reason) demand below 0 MW, demand above 3 × the zone's highest hour in the saved history, unknown zones, non-numeric values, and `hours` outside 1–168.
 
+## Data licence
+
+Demand data come from the IESO public report *PUB_DemandZonal* and are used under the IESO website Terms of Use (www.ieso.ca). Details and how the project meets the terms: `docs/DATA_CARD.md`.
+
+> Copyright © 2004-2026 Independent Electricity System Operator, all rights reserved. This information is subject to the Terms of Use set out in the IESO's website (www.ieso.ca)
+
+Python package licences: `THIRD_PARTY_LICENSES.md`.
+
 ## Generative AI disclosure (contract §12.6)
 
-The test harness (`tests/conftest.py`, `tests/test_api.py`, `tests/test_scoring.py`, `tests/test_qa_inputs.py`, `tests/smoke_live.py`, `tests/qa_inputs/`), the API input limits in `api.py`, `recalibrate_cutoffs.py`, `GLOSSARY.md` and `docs/adr/0001-priority-cut-offs.md` were written with the help of Claude (Anthropic) in Claude Code, from decisions the team made and reviewed.
+The test harness (`tests/conftest.py`, `tests/test_api.py`, `tests/test_scoring.py`, `tests/test_qa_inputs.py`, `tests/test_ieso_download.py`, `tests/smoke_live.py`, `tests/qa_inputs/`), the API input limits in `api.py`, the IESO download retries in `mvp_pipeline.py`, `recalibrate_cutoffs.py`, `list_licences.py`, `GLOSSARY.md` and `docs/adr/0001-priority-cut-offs.md` were written with the help of Claude (Anthropic) in Claude Code, from decisions the team made and reviewed.
 
 ## Files
 
@@ -81,6 +90,7 @@ The test harness (`tests/conftest.py`, `tests/test_api.py`, `tests/test_scoring.
 | `dispatch.py` | Crew routing rules (two-mode protocol) |
 | `briefing.py` | LLM shift briefing: facts, prompt, providers, validator, template fallback |
 | `api.py` | Optional REST API (FastAPI) |
+| `THIRD_PARTY_LICENSES.md` | Licence of every Python package used (contract §9); regenerate with `python list_licences.py` |
 | `recalibrate_cutoffs.py` | Recomputes the priority cut-offs (ADR 0001) from the saved models, without retraining |
 | `artifacts/` | Trained models, priority cut-offs, saved demand history |
 
