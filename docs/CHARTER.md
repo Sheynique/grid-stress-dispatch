@@ -87,7 +87,6 @@ No change widened the core decision or data source; most narrowed risk or fixed 
 | 6–29 Nov 2026 | Stakeholder narrowed from a Grid Operations Manager at Hydro One / IESO to the dispatch and maintenance supervisor at a local distribution company | Crew dispatch at shift handover is the LDC supervisor's decision; the IESO runs the market and the grid, not maintenance crews | **Confirm** |
 | 6–29 Nov 2026 | "Thermal and capacity stress" redefined as unusual demand for the zone, compared with its own month-hour baseline; no equipment-overload claims | Resolves the Gate 0–1 major risk: there are no failure logs, so stress is set by statistical thresholds (P95, z-score, IQR fence) | Inform |
 | 6–29 Nov 2026 | Gate 0–1 open question answered: competing zones are ranked by the P1–P4 matrix (severity × persistence); with limited crews, P1 gets mutual aid or escalates and P2 is deferred | Same task as approved, now made explicit and testable (REQ-2) | Not needed (as approved) |
-| **[TO FILL: date]** | **[TO FILL: any other change since Gate 0–1 that is missing, e.g. from the Gate 2 diagram]** | | |
 
 ## Data, tools, risks and deliverables
 
