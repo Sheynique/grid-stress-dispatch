@@ -58,6 +58,6 @@ Each member writes their own reflection here, in their own words; the contract g
 
 **[TO FILL: reflection]**
 
-### [TO FILL: teammate's full name]
+### Victor Okwueze
 
 **[TO FILL: reflection]**
