@@ -27,8 +27,8 @@ Each row names who did the work and where it can be checked. Correct any row tha
 | Cut-off recalibration to 30/70/92 | Sheynique Sam | `recalibrate_cutoffs.py`, ADR 0001, PR 2 |
 | QA rerun (QA-01, 03, 04, 08, 10, 11) | Sheynique Sam | `tests/evidence/qa_ui_rerun_20261212.md`, PR 2 and PR 3 |
 | Licences, IESO notice, defect D8 fix | Sheynique Sam | `THIRD_PARTY_LICENSES.md`, `docs/DATA_CARD.md`, PR 4 |
-| QA dry run of QA-02, 05, 06, 07, 13 | **[TO FILL: teammate's name]** | **[TO FILL: commit or PR link]** |
-| Final presentation and demo script | **[TO FILL: teammate's name]**, reviewed by Sheynique Sam | `docs/PRESENTATION.md`, **[TO FILL: commit or PR link]** |
+| QA dry run of QA-02, 05, 06, 07, 13 | Victor Okwueze | **[TO FILL: commit or PR link]** |
+| Final presentation and demo script | Victor Okwueze, reviewed by Sheynique Sam | `docs/PRESENTATION.md`, **[TO FILL: commit or PR link]** |
 | Charter, executive report | Sheynique Sam, reviewed by **[TO FILL: teammate's name]** | `docs/CHARTER.md`, `docs/EXECUTIVE_REPORT.md` |
 
 ## Generative AI use
