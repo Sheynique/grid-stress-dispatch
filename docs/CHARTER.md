@@ -16,7 +16,7 @@ The assistant tells a dispatch supervisor, at each shift handover, which of Onta
 | Repository | github.com/Sheynique/grid-stress-dispatch |
 | Charter version | Final, 15 Dec 2026; supersedes the Gate 0–1 project definition (*Ontario_Grid_Gate0_Revised 2*, created 3 Oct 2026, last revised 6 Nov 2026) |
 | Gate 0–1 definition | Project: *Ontario Electricity Grid Asset Stress & Dispatch Assistant*. Stakeholder: Grid Operations Manager at Hydro One / IESO. Data: IESO PUB_DemandZonal. Task: predict stressed zones, rank severity against each zone's historical baseline, recommend crew deployment. Major risk: defining "high stress" without utility failure logs. Open question: how to prioritise competing zones when crews are limited |
-| Gate 0–1 decision | **[TO FILL: Approved / Approved with conditions, and the conditions]** |
+| Gate 0–1 decision | Approved, 8 Oct 2026 |
 
 **Problem.** Supervisors plan crews from yesterday's demand and experience. Unusual demand in a zone ("stress") is hard to see a shift ahead, so crews arrive late or are sent where nothing happens.
 
