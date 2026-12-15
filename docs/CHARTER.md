@@ -57,7 +57,7 @@ One decision, one data source, one user flow: from IESO's public hourly zonal de
 - Automatic dispatch or any action in an external system: the app only recommends.
 - User accounts or sign-in on the dashboard.
 
-**Requirements tested by the QA plan** — **[TO CONFIRM: these IDs match the approved charter]**
+**Requirements tested by the QA plan.** The Gate 0–1 definition set the decision task; these numbered requirements were set out in this final charter, and each is tested by the QA plan (`docs/QA_PLAN.md`).
 
 | ID | Requirement |
 |---|---|
