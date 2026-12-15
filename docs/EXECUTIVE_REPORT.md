@@ -1,6 +1,6 @@
 # Executive report – Grid Stress & Maintenance Dispatch Assistant
 
-Draft of 12 Dec 2026 · Sheynique Sam, **[TO FILL: teammate's full name]**. Replace every **[TO FILL: …]** and check every **[TO CONFIRM: …]** before submission (contract §9, "Executive report").
+Draft of 12 Dec 2026 · Sheynique Sam, Victor Okwueze. Replace every **[TO FILL: …]** and check every **[TO CONFIRM: …]** before submission (contract §9, "Executive report").
 
 ## Summary
 
