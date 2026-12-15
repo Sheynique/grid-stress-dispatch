@@ -1,0 +1,11 @@
+zone,priority,action,demand_MW,peak_risk,severity,expected_stress_h,persistence,peak_hour,crew_mode,crew_status,inspection
+West,P2,Prepare,1893.0,0.9375840254875942,High,15.538950330615247,Sustained,2026-12-15 07:00:00,Pre-position,Own LDC crew,Transformer loading & cooling check; confirm switching plan
+East,P2,Prepare,870.0,0.8983453885674619,High,15.688937222350772,Sustained,2026-12-15 00:00:00,Immediate response,Respond now – Own LDC crew,Transformer loading & cooling check; confirm switching plan
+Northeast,P2,Prepare,1484.0,0.858713238852032,High,15.119072355251078,Sustained,2026-12-15 20:00:00,Pre-position,Own LDC crew,Transformer loading & cooling check; confirm switching plan
+Essa,P3,Monitor,1079.0,0.7774426814917134,Moderate,5.74980573106822,Short,2026-12-15 17:00:00,-,No crew needed,-
+Northwest,P3,Monitor,541.0,0.7291267854149894,Moderate,12.235870372637144,Sustained,2026-12-15 03:00:00,-,No crew needed,-
+Ottawa,P3,Monitor,1000.0,0.6976169389697365,Moderate,6.1727719115219335,Short,2026-12-15 18:00:00,-,No crew needed,-
+Southwest,P3,Monitor,3371.0,0.5975686041579309,Moderate,6.243094900776661,Short,2026-12-15 18:00:00,-,No crew needed,-
+Niagara,P3,Monitor,577.0,0.5742897665623719,Moderate,5.917858386433002,Short,2026-12-15 16:00:00,-,No crew needed,-
+Toronto,P4,Routine,5810.0,0.31807042366321764,Low,2.192394845500552,Brief,2026-12-15 16:00:00,-,No crew needed,-
+Bruce,P4,Routine,95.0,0.1884114664715128,Low,2.234121927202372,Brief,2026-12-15 12:00:00,-,No crew needed,-

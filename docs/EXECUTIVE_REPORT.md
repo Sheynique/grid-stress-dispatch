@@ -48,7 +48,7 @@ The same numbers are drawn as a chart on the "Baseline vs model" slide of the pr
 
 **The LLM briefing.** In 15 real Gemini drafts, none contained an invented number, time, zone or priority; 14 passed the checker and 1 was rejected by an overly strict rule, so the template was shown. 21 labelled test cases cover normal, ambiguous, invalid and outage inputs.
 
-**Acceptance tests.** **[TO CONFIRM after the QA dry run: 11 of 16 QA cases have passed, 3 passed with a limitation (checked by automated tests, not yet in the app's screens) and 2 are still to run (refresh and CSV download).]** 45 automated tests pass, and the deployed app passed a 6-step live check on 12 Dec 2026.
+**Acceptance tests.** All 16 QA cases pass in the app, the last five run on 15 Dec 2026. 45 automated tests pass, and the deployed app passed a 6-step live check on 14 Dec 2026.
 
 ## Limitations
 

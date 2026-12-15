@@ -126,13 +126,11 @@ Footer: Gemini gemini-3-flash-preview on Vertex AI. Details: LLM_TASK_CARD.md
 
 ## 9. Quality assurance
 
-**[TO FILL after the QA dry run: 11 of 16] acceptance tests pass in the app, and 45 automated tests pass in the repository**
+**All 16 acceptance tests pass in the app, and 45 automated tests pass in the repository**
 
 | Status | Cases | What they cover |
 |---|---|---|
-| Passed | **[TO FILL: 11]** | Main flow, ML output, P1 crews, LLM briefing and rejection, template fallback, map, scorecard, API key and limits |
-| Passed with limitation | **[TO FILL: 3]** | What-if, invalid file, offline: passed in automated tests, still to run in the app's screens |
-| Not yet run | **[TO FILL: 2]** | Refresh button and CSV download |
+| Passed | 16 of 16 | Main flow, refresh, ML output, P1 crews, what-if, invalid file, offline, LLM briefing and rejection, template fallback, map, scorecard, CSV export, API key and limits |
 
 - **Found and fixed:** deployed priority cut-offs did not match the reported KPIs (D7); IESO outages gave a bare 500 (D5)
 - **Found and fixed:** a dropped IESO connection quietly showed last year's data (D8); downloads now retry or fail clearly
@@ -140,7 +138,7 @@ Footer: Gemini gemini-3-flash-preview on Vertex AI. Details: LLM_TASK_CARD.md
 
 Footer: QA plan and evidence: docs/QA_PLAN.md and tests/evidence/
 
-> Notes: Update these counts after QA-02, 05, 06, 07 and 13 are run. The professor runs the QA plan as the acceptance user.
+> Notes: The last five cases (QA-02, 05, 06, 07, 13) were run in the app on 15 Dec 2026; evidence in tests/evidence/qa_ui_remaining_20261215.md. The deployed API also passed a 6-step live check.
 
 ## 10. Limits and recommendation
 
