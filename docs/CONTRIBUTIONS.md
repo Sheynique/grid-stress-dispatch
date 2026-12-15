@@ -9,7 +9,7 @@ The repository at github.com/Sheynique/grid-stress-dispatch is the verifiable re
 | Member | Role | Main responsibilities |
 |---|---|---|
 | Sheynique Sam | Technical lead, repository owner | Data pipeline, ML models, priority and crew rules, app and API, LLM briefing, deployment, technical documents, test harness |
-| **[TO FILL: teammate's full name]** | QA and presentation lead | QA dry run of the open cases (QA-02, 05, 06, 07, 13) and the final presentation and demo script, as assigned in the 29 Nov 2026 handoff note. **[TO FILL: anything else you did]** |
+| Victor Okwueze | QA and presentation lead | QA dry run of the open cases (QA-02, 05, 06, 07, 13) and the final presentation and demo script, as assigned in the 29 Nov 2026 handoff note. **[TO FILL: anything else you did]** |
 
 ## Contributions by deliverable
 
