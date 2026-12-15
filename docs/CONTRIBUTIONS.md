@@ -17,7 +17,7 @@ Each row names who did the work and where it can be checked. Correct any row tha
 
 | Deliverable | Who | Verifiable evidence |
 |---|---|---|
-| Data cleaning, stress labels, ML ensemble, backtest | Sheynique Sam **[TO CONFIRM: teammate's share, if any]** | `mvp_pipeline.py`, ML Capstone notebook, initial commit 29 Nov 2026 |
+| Data cleaning, stress labels, ML ensemble, backtest | Sheynique Sam **[TO CONFIRM: Victor Okwueze | `mvp_pipeline.py`, ML Capstone notebook, initial commit 29 Nov 2026 |
 | Priority matrix and crew routing | Sheynique Sam | `dispatch.py`, `scoring_service.py`; ADR 0001 |
 | Streamlit app, risk map, REST API | Sheynique Sam | `service.py`, `api.py` |
 | LLM shift briefing, validator, 21 labelled tests | Sheynique Sam | `briefing.py`, `LLM_TASK_CARD.md`, `tests/test_briefing.py` |
