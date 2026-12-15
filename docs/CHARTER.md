@@ -1,6 +1,6 @@
 # Final project charter – Grid Stress & Maintenance Dispatch Assistant
 
-Version of 15 Dec 2026. Replace every **[TO FILL: …]** and check every **[TO CONFIRM: …]** before submission (contract §9, "Final project charter").
+Final version, 15 Dec 2026 · Sheynique Sam, Victor Okwueze · Professor Marcos Bittercourt
 
 ## Project summary
 
