@@ -9,7 +9,7 @@ The assistant tells a dispatch supervisor, at each shift handover, which of Onta
 | Field | Value |
 |---|---|
 | Course | AIDI 1003 Capstone Term I, Durham College |
-| Team | Sheynique Sam; **[TO FILL: Victor Okwueze]** |
+| Team | Sheynique Sam; Victor Okwueze |
 | Professor | **[TO FILL: professor's name]** |
 | Stakeholder | Dispatch and maintenance supervisor at a local distribution company (LDC), working shift handovers at 00:00, 06:00, 12:00 and 18:00 |
 | Decision improved | Which zones get a crew, a standby call or monitoring during the next 24 hours |
