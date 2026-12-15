@@ -2,7 +2,7 @@
 
 Slide text and speaker notes for the final presentation: 10 slides plus a technical appendix (contract §9 recommends at most 10). Draft of 12 Dec 2026.
 
-The designed deck is a Claude artifact owned by Sheynique; it exports to PowerPoint or PDF. Edit the text here, then either update the deck or build the slides from this file. Replace every **[TO FILL: …]**. Slides 3, 5, 6, 7 and 10 show IESO data, so each keeps the IESO notice in its footer.
+The PowerPoint deck is `docs/Final_Presentation.pptx` (10 slides plus an appendix, with these speaker notes); edit it in PowerPoint and keep this file in step. Replace every **[TO FILL: …]**. Slides 3, 5, 6, 7 and 10 show IESO data, so each keeps the IESO notice in its footer.
 
 IESO notice (footer): *Copyright © 2004-2026 Independent Electricity System Operator, all rights reserved. This information is subject to the Terms of Use set out in the IESO's website (www.ieso.ca)*
 
