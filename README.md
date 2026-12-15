@@ -93,6 +93,7 @@ The test harness (`tests/conftest.py`, `tests/test_api.py`, `tests/test_scoring.
 | `THIRD_PARTY_LICENSES.md` | Licence of every Python package used (contract §9); regenerate with `python list_licences.py` |
 | `recalibrate_cutoffs.py` | Recomputes the priority cut-offs (ADR 0001) from the saved models, without retraining |
 | `artifacts/` | Trained models, priority cut-offs, saved demand history |
+| `docs/CHARTER.md`, `docs/EXECUTIVE_REPORT.md`, `docs/CONTRIBUTIONS.md` | Final charter, executive report and contribution record (contract §9); what is left to fill in: `docs/FINAL_DELIVERABLES.md` |
 
 ## Optional: Cloud Run deployment
 

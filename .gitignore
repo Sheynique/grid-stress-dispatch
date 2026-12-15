@@ -16,3 +16,9 @@ application_default_credentials.json
 *.bak
 .DS_Store
 Thumbs.db
+
+# Presentation files are kept locally, not in the repository
+docs/Final_Presentation.pptx
+docs/PRESENTATION.md
+docs/PRESENTATION_PREP.md
+~$*

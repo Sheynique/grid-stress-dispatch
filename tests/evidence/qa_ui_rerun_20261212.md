@@ -34,7 +34,7 @@ Team dry run (not the professor's acceptance run). Cloud app: `https://grid-stre
   - Toronto 29% (Moderate, yellow) · P4 Routine · 1.7 h
   - Niagara 33% (Moderate, yellow) · P4 Routine · 3.6 h
   - Bruce 18% (Low, green) · P4 Routine · 1.6 h
-  - These three were hovered by the team in a full-size browser (screenshots cropped to the map: `qa11_tooltip_toronto_20261212.png`, `qa11_tooltip_niagara_20261212.png`, `qa11_tooltip_bruce_20261212.png`). All 10 zones checked.
+  - These three were hovered by the team in a full-size browser (screenshots cropped to the map: `qa11_tooltip_toronto_20261212.png`, `qa11_tooltip_niagara_20261212.png`, `qa11_tooltip_bruce_20261212.png`). All 10 zones checked. The IESO notice strip under each screenshot was added afterwards, below the captured area.
 
 ## Score my demand → Saved history, values unchanged (cloud) – QA-04
 
@@ -51,3 +51,7 @@ LLM briefing for this board: "Bruce is P1 with a peak risk of 98% at 01:00 …; 
 ## Local app, no LLM – QA-10
 
 Same Today's board as the cloud app (identical tiles and zones). Briefing label: "Template briefing (LLM not used: no LLM configured)". Text: "West – P2 Prepare: peak risk 92% at 08:00, about 15.8 h of stress expected; crew: Own LDC crew." / "Northeast – P2 Prepare: peak risk 85% at 19:00, about 14.7 h …" / P3 and P4 lists as on the board.
+
+---
+
+Copyright © 2004-2026 Independent Electricity System Operator, all rights reserved. This information is subject to the Terms of Use set out in the IESO's website (www.ieso.ca)
