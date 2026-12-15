@@ -14,7 +14,7 @@ IESO notice (footer): *Copyright © 2004-2026 Independent Electricity System Ope
 
 Grid Stress & Maintenance Dispatch Assistant: Ontario's public demand data turned into a ranked crew plan for the shift supervisor.
 
-Sheynique Sam · **[TO FILL: teammate's name]** · December 2026
+Sheynique Sam · Victor Okwueze · December 2026
 
 > Notes: Open with the question a dispatch supervisor faces at every shift handover. Introduce both team members and who presents which part. About 30 seconds. **[TO FILL: who presents which slides]**
 

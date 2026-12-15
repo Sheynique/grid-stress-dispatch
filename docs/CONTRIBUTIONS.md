@@ -17,6 +17,7 @@ Each row names who did the work and where it can be checked. Correct any row tha
 
 | Deliverable | Who | Verifiable evidence |
 |---|---|---|
+| Gate 0–1 project definition and presentation | Sheynique Sam, Victor Okwueze **[TO CONFIRM: each member's part]** | *Ontario_Grid_Gate0_Revised 2.pptx*: created by Sheynique Sam 3 Oct 2026, last revised by Victor Okwueze 6 Nov 2026 |
 | Data cleaning, stress labels, ML ensemble, backtest | Sheynique Sam, reviewed by Victor Okwueze | `mvp_pipeline.py`, ML Capstone notebook, initial commit 29 Nov 2026 |
 | Priority matrix and crew routing | Sheynique Sam | `dispatch.py`, `scoring_service.py`; ADR 0001 |
 | Streamlit app, risk map, REST API | Sheynique Sam | `service.py`, `api.py` |

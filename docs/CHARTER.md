@@ -1,6 +1,6 @@
 # Final project charter – Grid Stress & Maintenance Dispatch Assistant
 
-Draft of 12 Dec 2026. Replace every **[TO FILL: …]** and check every **[TO CONFIRM: …]** before submission (contract §9, "Final project charter").
+Version of 15 Dec 2026. Replace every **[TO FILL: …]** and check every **[TO CONFIRM: …]** before submission (contract §9, "Final project charter").
 
 ## Project summary
 
@@ -10,12 +10,13 @@ The assistant tells a dispatch supervisor, at each shift handover, which of Onta
 |---|---|
 | Course | AIDI 1003 Capstone Term I, Durham College |
 | Team | Sheynique Sam; Victor Okwueze |
-| Professor | **[TO FILL: professor's name]** |
+| Professor | Marcos Bittercourt |
 | Stakeholder | Dispatch and maintenance supervisor at a local distribution company (LDC), working shift handovers at 00:00, 06:00, 12:00 and 18:00 |
 | Decision improved | Which zones get a crew, a standby call or monitoring during the next 24 hours |
 | Repository | github.com/Sheynique/grid-stress-dispatch |
-| Charter version | Final, **[TO FILL: date]**; supersedes the Gate 1 charter of **[TO FILL: Gate 1 date]** |
-| Gate 1 decision | **[TO FILL: Approved / Approved with conditions, and the conditions]** |
+| Charter version | Final, 15 Dec 2026; supersedes the Gate 0–1 project definition (*Ontario_Grid_Gate0_Revised 2*, created 3 Oct 2026, last revised 6 Nov 2026) |
+| Gate 0–1 definition | Project: *Ontario Electricity Grid Asset Stress & Dispatch Assistant*. Stakeholder: Grid Operations Manager at Hydro One / IESO. Data: IESO PUB_DemandZonal. Task: predict stressed zones, rank severity against each zone's historical baseline, recommend crew deployment. Major risk: defining "high stress" without utility failure logs. Open question: how to prioritise competing zones when crews are limited |
+| Gate 0–1 decision | **[TO FILL: Approved / Approved with conditions, and the conditions]** |
 
 **Problem.** Supervisors plan crews from yesterday's demand and experience. Unusual demand in a zone ("stress") is hard to see a shift ahead, so crews arrive late or are sent where nothing happens.
 
@@ -82,7 +83,11 @@ No change widened the core decision or data source; most narrowed risk or fixed 
 | Before 29 Nov 2026 | Report-style dashboard, risk map, KPI scorecard and backtest page | Communicate findings, not only charts (REQ-7) | Inform |
 | Before 29 Nov 2026 | LLM shift briefing on Gemini via Vertex AI, signed in with the service account instead of an API key | The organisation's policy blocks API keys | **Confirm**: Vertex AI is billed per token (fractions of a cent per briefing); the free route is Ollama or the template |
 | Before 29 Nov 2026 | Public deployment on Google Cloud Run | Optional sharing; the local run stays the main path | **Confirm**: optional cloud cost (contract §11) |
-| **[TO FILL: date]** | **[TO FILL: any change made before 29 Nov that is missing, compared with the Gate 1 charter and Gate 2 diagram]** | | |
+| 6–29 Nov 2026 | Name changed from *Ontario Electricity Grid Asset Stress & Dispatch Assistant* to *Grid Stress & Maintenance Dispatch Assistant* | The data has no asset ratings or condition, so "asset" overstated what the app can say | Inform |
+| 6–29 Nov 2026 | Stakeholder narrowed from a Grid Operations Manager at Hydro One / IESO to the dispatch and maintenance supervisor at a local distribution company | Crew dispatch at shift handover is the LDC supervisor's decision; the IESO runs the market and the grid, not maintenance crews | **Confirm** |
+| 6–29 Nov 2026 | "Thermal and capacity stress" redefined as unusual demand for the zone, compared with its own month-hour baseline; no equipment-overload claims | Resolves the Gate 0–1 major risk: there are no failure logs, so stress is set by statistical thresholds (P95, z-score, IQR fence) | Inform |
+| 6–29 Nov 2026 | Gate 0–1 open question answered: competing zones are ranked by the P1–P4 matrix (severity × persistence); with limited crews, P1 gets mutual aid or escalates and P2 is deferred | Same task as approved, now made explicit and testable (REQ-2) | Not needed (as approved) |
+| **[TO FILL: date]** | **[TO FILL: any other change since Gate 0–1 that is missing, e.g. from the Gate 2 diagram]** | | |
 
 ## Data, tools, risks and deliverables
 
