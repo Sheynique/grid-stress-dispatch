@@ -16,7 +16,7 @@ The four final documents are drafts with **[TO FILL: â€¦]** and **[TO CONFIRM: â
 - [ ] Fill in every `[TO FILL` and check every `[TO CONFIRM` (search for them: `git grep -n "TO FILL\|TO CONFIRM" docs`)
 - [ ] Each member writes their own reflection in `CONTRIBUTIONS.md`, without AI
 - [ ] Both members prepare with `docs/PRESENTATION_PREP.md`: demo runbook and question bank
-- [ ] Rehearse the presentation once, timed, including the offline backup
+- [ ] Record the presentation together (plan in `docs/PRESENTATION_PREP.md`), then **each member uploads the same video** to the assignment on the course page
 - [ ] Keep the IESO notice on every slide or page that shows IESO data
 
 ## How to edit and push

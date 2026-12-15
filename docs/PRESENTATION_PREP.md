@@ -1,19 +1,54 @@
 # Final presentation – preparation guide for both team members
 
-The final presentation is in person, with both members present. The professor will ask technical questions and run live tests of the app. **Each of us must be able to demonstrate every function and answer every question below**, not only our own part.
+**Change from the professor:** the final presentation is now a **detailed recorded presentation**, not in person. Both members appear in the same recording, and **each member submits the same video separately** through the assignment on the Capstone course page.
+
+With no live Q&A, the video itself has to answer the technical questions and show the live tests. The recording plan below does that; the question bank still prepares each of us for the individual defense.
 
 Slide text and speaker notes: `docs/PRESENTATION.md`. Requirements: `docs/CHARTER.md` (REQ-1 to REQ-7). Acceptance tests: `docs/QA_PLAN.md`.
 
-## Before the presentation
+## Recording plan
 
-**The day before**
+**Before recording**
+
+- [ ] Check the assignment page for a length limit, file type and size limit; adjust the timings below to fit
+- [ ] QA-02, 05, 06, 07 and 13 run, and slide 9 shows the final QA counts
+- [ ] Tool: Windows 11 Snipping Tool (Win + Shift + R, with microphone on) for screen and voice; OBS Studio (free) or a Teams/Zoom meeting recording to show both faces. Whoever is not sharing joins the call so both voices are on one recording
+- [ ] Do Not Disturb on, email and chat closed, browser zoom 125%, a quiet room and a headset microphone
+- [ ] Open both cloud links 10 minutes before (Cloud Run sleeps when idle) and start the local app
+- [ ] Load the API key with the command under "REST API", which does not print it. Never scroll the terminal back over it
+- [ ] Record a 30-second test and play it back for sound and readability
+
+**Running order** (both members present and demonstrate; target about 20–25 minutes)
+
+| Part | Who | Content | Covers |
+|---|---|---|---|
+| 1. Introduction (1 min) | Both | Each says their name and role, on camera | All members present |
+| 2. Problem and solution (3 min) | **[TO FILL]** | Slides 1–3: stakeholder, decision, harm, data | Business problem and solution |
+| 3. Architecture and decisions (4 min) | **[TO FILL]** | Slide 4 and `docs/ARCHITECTURE.md` diagram; "Architecture in two minutes" below; why XGBoost + CatBoost, F2, 30/70/92, a validated LLM, Cloud Run | Architecture, technologies, decisions |
+| 4. Live demo (8 min) | Both, split the steps | Demo runbook steps 1–13, saying the requirement for each ("this shows REQ-3") | All functions; requirements met |
+| 5. Live tests (3 min) | **[TO FILL]** | `python -m pytest -q` (45 passed), `python tests/smoke_live.py` (6/6), REST calls (401, 200, 422), Wi-Fi off → IESO error, Saved history still works | Live application tests |
+| 6. Results and QA (3 min) | **[TO FILL]** | Slides 5, 6, 8, 9: baseline vs model, 20 of 22 KPIs, LLM evaluation, QA status, defects found and fixed | Requirements met, reliability |
+| 7. Technical Q&A (3 min) | Both, alternating | Each answers 3 questions from the bank on camera, e.g. 9, 11, 17, 21, 27, 29 | Technical questions |
+| 8. Limits and recommendation (1 min) | **[TO FILL]** | Slide 10; say the known gaps (D2, D6) openly | Honesty about scope |
+
+**After recording**
+
+- [ ] Watch it all once: no API key, email, notification or personal information on screen; every part audible
+- [ ] Trim the start and end only; no cuts inside the demo, so it is clearly live
+- [ ] Name it `GridStress_FinalPresentation_<team>.mp4` and share the same file with each other
+- [ ] **Each member uploads the same file** to the assignment on the course page, and checks it plays after upload
+- [ ] Keep a copy in OneDrive or Google Drive and put the link in `tests/evidence/README.md` (GitHub refuses files over 100 MB)
+
+## Before recording (setup checklist)
+
+**The day before recording**
 
 - [ ] Both laptops: `git pull`, `.venv\Scripts\activate`, `pip install -r requirements.txt`, `python -m pytest -q` (all tests pass), `streamlit run service.py` opens at http://localhost:8501
 - [ ] Run the five open QA cases (QA-02, 05, 06, 07, 13) and update the QA counts on slide 9
 - [ ] One full timed rehearsal, including the offline backup and the API calls
 - [ ] Each of us answers the question bank below aloud, without notes
 
-**30 minutes before**
+**30 minutes before recording**
 
 - [ ] Open the cloud app https://grid-stress-ui-dfrravehba-pd.a.run.app and wait for Today's board. Cloud Run sleeps when idle: the first load can take 15–30 s
 - [ ] Wake the API: open https://grid-stress-api-dfrravehba-pd.a.run.app/health (should show `{"status":"ok"...}`)
@@ -64,7 +99,7 @@ $api = "https://grid-stress-api-dfrravehba-pd.a.run.app"
 
 Shortcut for all of these at once: `python tests/smoke_live.py` (with `API_URL` and `API_KEY` set) runs six checks and saves evidence.
 
-### Known gaps to say openly if a test hits them
+### Known gaps to say openly in the recording
 
 - **Upload in the app has no MW limits (D6).** The API refuses negative or impossible values, but a CSV with, say, −500 MW uploaded in the app is scored. Say so; do not pretend otherwise.
 - **The checker misses added causes (D2)**, e.g. "due to cold weather"; it can also reject a correct briefing (D1), which fails safe.
