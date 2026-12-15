@@ -29,7 +29,7 @@ Each row names who did the work and where it can be checked. Correct any row tha
 | Licences, IESO notice, defect D8 fix | Sheynique Sam | `THIRD_PARTY_LICENSES.md`, `docs/DATA_CARD.md`, PR 4 |
 | QA dry run of QA-02, 05, 06, 07, 13 | Victor Okwueze | **[TO FILL: commit or PR link]** |
 | Final presentation and demo script | Victor Okwueze, reviewed by Sheynique Sam | `docs/PRESENTATION.md`, **[TO FILL: commit or PR link]** |
-| Charter, executive report | Sheynique Sam, reviewed by **[TO FILL: teammate's name]** | `docs/CHARTER.md`, `docs/EXECUTIVE_REPORT.md` |
+| Charter, executive report | Sheynique Sam, reviewed by Victor Okwueze | `docs/CHARTER.md`, `docs/EXECUTIVE_REPORT.md` |
 
 ## Generative AI use
 
